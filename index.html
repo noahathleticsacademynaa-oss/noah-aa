@@ -1,0 +1,437 @@
+{\rtf1\ansi\ansicpg932\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 .SFNSMono-Light_YAXS140B3B6_wght1C20000;\f1\fnil\fcharset0 .AppleSystemUIFontMonospaced-Regular;\f2\fnil\fcharset0 .SFNS-Regular_wdth_opsz110000_GRAD_wght2260000;
+}
+{\colortbl;\red255\green255\blue255;\red42\green42\blue39;\red252\green253\blue251;\red4\green57\blue181;
+\red16\green19\blue24;\red15\green112\blue1;\red162\green55\blue4;}
+{\*\expandedcolortbl;;\cssrgb\c21569\c21569\c20392;\cssrgb\c99216\c99216\c98824;\cssrgb\c0\c31765\c76078;
+\cssrgb\c7843\c9412\c12157;\cssrgb\c0\c50196\c0;\cssrgb\c70196\c29020\c0;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs16\fsmilli8250 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 bash\cb1 \
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs24 \cf4 \cb3 \strokec4 cat\cf5 \strokec5  > /mnt/user-data/outputs/index.html << \cf6 \strokec6 'HTMLEOF'\
+\pard\pardeftab720\partightenfactor0
+\cf5 \strokec5 <!DOCTYPE html>\
+<html lang="ja">\
+<head>\
+<meta charset="UTF-8">\
+<meta name="viewport" content="width=device-width, initial-scale=1.0">\
+<title>NOAH.AA | NOAH ATHLETICS ACADEMY</title>\
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;500;700;900&family=Nunito:wght@700;900&display=swap" rel="stylesheet">\
+<style>\
+*\{margin:0;padding:0;box-sizing:border-box\}\
+:root\{\
+  --bg:#16181F;--bg2:#1E2029;--bg3:#252830;--surface:#2A2D38;\
+  --accent:#E84A3A;--accent2:#C9A84C;--white:#F0F2F5;\
+  --muted:rgba(240,242,245,0.55);--faint:rgba(240,242,245,0.25);\
+  --sky:#5B9BD5;--skysoft:#EBF3FB;--skytxt:#1A4A7A;\
+  --mint:#3BAA82;--mintsoft:#E8F7F2;--minttxt:#0D5C40;\
+\}\
+body\{background:var(--bg);color:var(--white);font-family:'Noto Sans JP',sans-serif;overflow-x:hidden;line-height:1.7\}\
+a\{text-decoration:none;color:inherit\}\
+html\{scroll-behavior:smooth\}\
+\
+nav\{background:rgba(22,24,31,0.97);border-bottom:1px solid rgba(232,74,58,0.2);padding:18px 44px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100\}\
+.nav-logo\{display:flex;flex-direction:column;line-height:1\}\
+.nl-main\{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:5px;color:var(--white)\}\
+.nl-main span\{color:var(--accent)\}\
+.nl-sub\{font-size:9px;letter-spacing:3px;color:var(--faint);margin-top:2px\}\
+.nav-links\{display:flex;gap:24px;list-style:none;align-items:center\}\
+.nav-links a\{font-size:11px;letter-spacing:2px;font-weight:500;color:var(--muted);transition:color .2s\}\
+.nav-links a:hover\{color:var(--accent)\}\
+.nav-cta\{padding:8px 20px;background:var(--accent);border-radius:20px;color:var(--white)!important;font-size:11px;letter-spacing:2px;font-weight:700\}\
+\
+.hero\{padding:100px 44px 80px;display:flex;align-items:center;gap:64px;background:var(--bg)\}\
+.hero-left\{flex:1\}\
+.hero-kicker\{font-size:10px;letter-spacing:5px;color:var(--accent);font-weight:700;margin-bottom:18px\}\
+.hero-title\{font-family:'Bebas Neue',sans-serif;font-size:clamp(72px,13vw,130px);line-height:.92;letter-spacing:1px;color:var(--white)\}\
+.hero-title .o\{color:var(--accent)\}\
+.hero-tagline\{margin-top:20px;font-size:14px;color:var(--muted);line-height:2;max-width:400px\}\
+.hero-btns\{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap\}\
+.btn-primary\{display:inline-block;padding:13px 32px;background:var(--accent);border-radius:24px;font-size:12px;letter-spacing:3px;font-weight:700;color:var(--white);transition:opacity .2s;cursor:pointer\}\
+.btn-primary:hover\{opacity:.88\}\
+.btn-ghost\{display:inline-block;padding:12px 28px;border:1.5px solid rgba(240,242,245,0.25);border-radius:24px;font-size:12px;letter-spacing:3px;font-weight:500;color:var(--muted);transition:all .2s;cursor:pointer\}\
+.btn-ghost:hover\{border-color:var(--accent);color:var(--accent)\}\
+.hero-right\{display:flex;flex-direction:column;gap:12px;min-width:180px\}\
+.hero-stat\{background:var(--surface);border-radius:16px;padding:20px 22px;text-align:center\}\
+.hs-num\{font-family:'Bebas Neue',sans-serif;font-size:40px;color:var(--accent);line-height:1\}\
+.hs-label\{font-size:10px;letter-spacing:3px;color:var(--faint);margin-top:4px\}\
+.hero-rep\{font-size:11px;color:var(--faint);letter-spacing:2px;text-align:center;padding:12px\}\
+\
+.deco\{width:100%;height:1px;background:rgba(240,242,245,0.08)\}\
+.sec\{padding:72px 44px\}\
+.slabel\{font-size:10px;letter-spacing:5px;color:var(--accent);font-weight:700;margin-bottom:12px\}\
+.stitle\{font-family:'Bebas Neue',sans-serif;font-size:clamp(30px,5vw,52px);letter-spacing:2px;line-height:1;color:var(--white)\}\
+.sline\{width:32px;height:3px;background:var(--accent);border-radius:2px;margin:18px 0\}\
+.sdesc\{font-size:13px;color:var(--muted);line-height:2;max-width:600px\}\
+\
+.course-grid\{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:40px\}\
+\
+.card-f\{background:var(--skysoft);border-radius:20px;padding:28px 24px;color:var(--skytxt);border:1.5px solid #C3DCF3\}\
+.card-f .ctag\{font-size:10px;letter-spacing:3px;font-weight:700;color:var(--sky);margin-bottom:10px\}\
+.card-f .cage\{font-family:'Nunito',sans-serif;font-size:30px;font-weight:900;color:var(--skytxt);margin-bottom:2px\}\
+.card-f .cname\{font-size:12px;font-weight:700;color:var(--sky);margin-bottom:14px;line-height:1.5\}\
+.card-f .cdesc\{font-size:11.5px;line-height:1.9;color:#1A4A7A\}\
+.card-f .cpw\{margin-top:20px;padding-top:16px;border-top:1px solid rgba(91,155,213,0.25)\}\
+.card-f .cpbig\{font-family:'Nunito',sans-serif;font-size:32px;font-weight:900;color:var(--skytxt)\}\
+\
+.card-d\{background:var(--mintsoft);border-radius:20px;padding:28px 24px;color:var(--minttxt);border:1.5px solid #9FD8C6\}\
+.card-d .ctag\{font-size:10px;letter-spacing:3px;font-weight:700;color:var(--mint);margin-bottom:10px\}\
+.card-d .cage\{font-family:'Nunito',sans-serif;font-size:30px;font-weight:900;color:var(--minttxt);margin-bottom:2px\}\
+.card-d .cname\{font-size:12px;font-weight:700;color:var(--mint);margin-bottom:14px;line-height:1.5\}\
+.card-d .cdesc\{font-size:11.5px;line-height:1.9;color:#0D5C40\}\
+.card-d .cpw\{margin-top:20px;padding-top:16px;border-top:1px solid rgba(59,170,130,0.25)\}\
+.card-d .cpbig\{font-family:'Nunito',sans-serif;font-size:32px;font-weight:900;color:var(--minttxt)\}\
+\
+.card-p\{background:var(--surface);border-radius:20px;padding:28px 24px;color:var(--white);border:1.5px solid rgba(232,74,58,0.35)\}\
+.card-p .ctag\{font-size:10px;letter-spacing:3px;font-weight:700;color:var(--accent);margin-bottom:10px\}\
+.card-p .cage\{font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:2px;color:var(--white);margin-bottom:2px\}\
+.card-p .cname\{font-size:12px;font-weight:700;color:var(--accent2);margin-bottom:14px;letter-spacing:.5px;line-height:1.5\}\
+.card-p .cdesc\{font-size:11.5px;line-height:1.9;color:var(--muted)\}\
+.card-p .cpw\{margin-top:20px;padding-top:16px;border-top:1px solid rgba(240,242,245,0.1)\}\
+.card-p .prow\{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px\}\
+.card-p .plabel\{font-size:10px;color:var(--faint)\}\
+.card-p .pval\{font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--white)\}\
+.card-p .punit\{font-size:10px;color:var(--faint);margin-left:2px\}\
+.note\{font-size:11px;color:var(--faint);margin-top:12px\}\
+\
+.sch-table\{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:32px\}\
+.sch-table th\{background:var(--surface);padding:13px 18px;font-size:10px;letter-spacing:3px;color:var(--accent);text-align:left;font-weight:700\}\
+.sch-table td\{padding:14px 18px;font-size:13px;border-bottom:1px solid rgba(240,242,245,0.06);background:var(--bg3)\}\
+.tc\{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:2px;color:var(--white)\}\
+.badge\{display:inline-block;padding:4px 12px;font-size:10px;letter-spacing:1px;font-weight:700;border-radius:12px\}\
+.bs\{background:var(--skysoft);color:var(--skytxt);border:1px solid #C3DCF3\}\
+.bm\{background:var(--mintsoft);color:var(--minttxt);border:1px solid #9FD8C6\}\
+.bp\{background:rgba(232,74,58,0.12);color:#E8705A;border:1px solid rgba(232,74,58,0.3)\}\
+.break-tr td\{background:var(--bg);font-size:10px;color:var(--faint);letter-spacing:3px;text-align:center;padding:6px\}\
+\
+.online-note-box\{background:var(--surface);border-radius:14px;padding:20px 24px;margin-top:24px;font-size:12.5px;color:var(--muted);line-height:2;border-left:3px solid var(--accent2)\}\
+.online-grid\{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px\}\
+.oc\{border-radius:18px;padding:28px 24px\}\
+.oc-s\{background:var(--skysoft);border:1.5px solid #C3DCF3\}\
+.oc-m\{background:var(--mintsoft);border:1.5px solid #9FD8C6\}\
+.oc-d\{background:var(--surface);border:1.5px solid rgba(232,74,58,0.3)\}\
+.oc-g\{background:var(--surface);border:1.5px solid rgba(201,168,76,0.35)\}\
+.oc-s .ot,.oc-m .ot\{font-family:'Nunito',sans-serif;font-size:17px;font-weight:900;margin-bottom:8px\}\
+.oc-d .ot,.oc-g .ot\{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px;margin-bottom:8px\}\
+.oc-s .ot\{color:var(--skytxt)\}.oc-m .ot\{color:var(--minttxt)\}\
+.oc-d .ot\{color:var(--white)\}.oc-g .ot\{color:var(--accent2)\}\
+.oc-s .od\{font-size:11.5px;line-height:1.9;color:#1A4A7A;margin-bottom:16px\}\
+.oc-m .od\{font-size:11.5px;line-height:1.9;color:#0D5C40;margin-bottom:16px\}\
+.oc-d .od,.oc-g .od\{font-size:11.5px;line-height:1.9;color:var(--muted);margin-bottom:16px\}\
+.free-pill\{display:inline-block;padding:3px 12px;border-radius:12px;font-size:10px;font-weight:700;letter-spacing:1px;margin-bottom:12px\}\
+.fp-s\{background:#D4EAF9;color:var(--skytxt);border:1px solid #C3DCF3\}\
+.fp-m\{background:#C8EDE1;color:var(--minttxt);border:1px solid #9FD8C6\}\
+.fp-d\{background:rgba(232,74,58,0.1);color:#E8705A;border:1px solid rgba(232,74,58,0.3)\}\
+.fp-g\{background:rgba(201,168,76,0.12);color:var(--accent2);border:1px solid rgba(201,168,76,0.3)\}\
+.oc-s .op\{font-family:'Nunito',sans-serif;font-size:34px;font-weight:900;color:var(--skytxt)\}\
+.oc-m .op\{font-family:'Nunito',sans-serif;font-size:34px;font-weight:900;color:var(--minttxt)\}\
+.oc-d .op\{font-family:'Bebas Neue',sans-serif;font-size:36px;color:var(--white)\}\
+.oc-g .op\{font-family:'Bebas Neue',sans-serif;font-size:36px;color:var(--accent2)\}\
+.ou\{font-size:12px;opacity:.55;margin-left:3px\}\
+.spot\{font-size:11px;margin-top:10px;padding-top:10px\}\
+\
+.personal-box\{background:var(--surface);border-radius:20px;padding:40px;margin-top:36px;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:center;border:1.5px solid rgba(201,168,76,0.35)\}\
+.pb-tag\{font-size:10px;letter-spacing:5px;color:var(--accent2);font-weight:700;margin-bottom:10px\}\
+.pb-title\{font-family:'Bebas Neue',sans-serif;font-size:38px;letter-spacing:2px;color:var(--white);margin-bottom:4px\}\
+.pb-sub\{font-size:13px;color:var(--accent2);font-weight:700;margin-bottom:18px\}\
+.pb-desc\{font-size:12.5px;line-height:2;color:var(--muted)\}\
+.pb-price\{font-family:'Bebas Neue',sans-serif;font-size:72px;color:var(--accent2);line-height:1;text-align:right\}\
+.pb-plabel\{font-size:11px;color:var(--faint);letter-spacing:2px;text-align:right;margin-top:6px\}\
+.pb-btn\{display:inline-block;margin-top:24px;padding:12px 32px;border:1.5px solid var(--accent2);border-radius:24px;font-size:11px;letter-spacing:3px;font-weight:700;color:var(--accent2);cursor:pointer;transition:all .3s\}\
+.pb-btn:hover\{background:var(--accent2);color:var(--bg)\}\
+\
+.coach-inner\{display:grid;grid-template-columns:200px 1fr;gap:48px;align-items:start;margin-top:40px\}\
+.coach-photo\{width:200px;height:260px;background:var(--surface);border-radius:16px;display:flex;align-items:center;justify-content:center;border:1.5px solid rgba(240,242,245,0.1)\}\
+.cp-initials\{font-family:'Bebas Neue',sans-serif;font-size:60px;color:rgba(232,74,58,0.3);letter-spacing:-3px\}\
+.c-name-jp\{font-size:22px;font-weight:900;letter-spacing:3px;color:var(--white);margin-bottom:3px\}\
+.c-name-en\{font-family:'Bebas Neue',sans-serif;font-size:15px;letter-spacing:6px;color:var(--accent);margin-bottom:18px\}\
+.c-role\{font-size:11px;letter-spacing:2px;color:var(--faint);margin-bottom:20px\}\
+.c-text\{font-size:13px;line-height:2.2;color:var(--muted)\}\
+\
+.contact-sec\{background:var(--bg2);text-align:center;padding:80px 44px\}\
+.ct-sub\{font-size:13px;color:var(--muted);margin:16px 0 40px;line-height:2\}\
+\
+footer\{background:var(--surface);padding:28px 44px;display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(240,242,245,0.08)\}\
+.fl\{font-family:'Bebas Neue',sans-serif;font-size:17px;letter-spacing:4px;color:var(--white)\}\
+.fl span\{color:var(--accent)\}\
+.fl-sub\{font-size:9px;letter-spacing:2px;color:var(--faint);margin-top:2px\}\
+.fc\{font-size:10px;color:var(--faint)\}\
+\
+@media(max-width:700px)\{\
+  nav\{padding:14px 20px\}\
+  .nav-links\{display:none\}\
+  .hero\{flex-direction:column;padding:60px 20px 40px;gap:32px\}\
+  .hero-right\{flex-direction:row;flex-wrap:wrap;justify-content:center\}\
+  .hero-stat\{min-width:120px\}\
+  .sec\{padding:52px 20px\}\
+  .course-grid\{grid-template-columns:1fr\}\
+  .personal-box\{grid-template-columns:1fr;gap:24px\}\
+  .pb-price\{text-align:left;font-size:56px\}\
+  .coach-inner\{grid-template-columns:1fr\}\
+  .coach-photo\{width:100%;height:200px\}\
+  footer\{flex-direction:column;gap:12px;text-align:center;padding:24px 20px\}\
+\}\
+</style>\
+</head>\
+<body>\
+\
+<nav>\
+  <div class="nav-logo">\
+    <div class="nl-main">NOAH<span>.</span>AA</div>\
+    <div class="nl-sub">NOAH ATHLETICS ACADEMY</div>\
+  </div>\
+  <ul class="nav-links">\
+    <li><a href="#courses">COURSES</a></li>\
+    <li><a href="#schedule">SCHEDULE</a></li>\
+    <li><a href="#online">ONLINE</a></li>\
+    <li><a href="#personal">PERSONAL</a></li>\
+    <li><a href="#coach">COACH</a></li>\
+    <li><a href="#contact" class="nav-cta">\uc0\u20307 \u39443 \u30003 \u36796 \u12415 </a></li>\
+  </ul>\
+</nav>\
+\
+<div class="hero">\
+  <div class="hero-left">\
+    <div class="hero-kicker">NOAH ATHLETICS ACADEMY</div>\
+    <div class="hero-title">N<span class="o">O</span>AH</div>\
+    <div style="font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:6px;color:var(--faint);margin-top:10px">NOAH.AA \'97 \uc0\u12494 \u12450 \u12480 \u12502 \u12523 \u12456 \u12452 </div>\
+    <div class="hero-tagline">\
+      \uc0\u38520 \u19978 \u31478 \u25216 \u12434 \u36890 \u12375 \u12390 \u12473 \u12509 \u12540 \u12484 \u12398 \u27005 \u12375 \u12373 \u12434 \u30693 \u12427 <br>\
+      <span style="font-size:11px;letter-spacing:2px;color:var(--faint)">Discover the joy of sports through athletics</span>\
+    </div>\
+    <div class="hero-btns">\
+      <a href="#courses" class="btn-primary">\uc0\u12467 \u12540 \u12473 \u12434 \u35211 \u12427 </a>\
+      <a href="#contact" class="btn-ghost">\uc0\u28961 \u26009 \u20307 \u39443 \u30003 \u36796 \u12415 </a>\
+    </div>\
+  </div>\
+  <div class="hero-right">\
+    <div class="hero-stat"><div class="hs-num">3</div><div class="hs-label">COURSES</div></div>\
+    <div class="hero-stat"><div class="hs-num">90</div><div class="hs-label">MIN LESSON</div></div>\
+    <div class="hero-stat"><div class="hs-num" style="font-size:28px;padding-top:4px">PM</div><div class="hs-label">FACE TO FACE</div></div>\
+    <div class="hero-rep">\uc0\u20195 \u34920  / \u23665 \u38555  \u20035 \u24859 </div>\
+  </div>\
+</div>\
+<div class="deco"></div>\
+\
+<!-- COURSES -->\
+<div class="sec" id="courses" style="background:var(--bg)">\
+  <div class="slabel">COURSES</div>\
+  <div class="stitle">\uc0\u12467 \u12540 \u12473 \u26696 \u20869 </div>\
+  <div class="sline"></div>\
+  <div class="sdesc">\uc0\u24180 \u40802 \u12539 \u30446 \u27161 \u12395 \u21512 \u12431 \u12379 \u12383 3\u12388 \u12398 \u12467 \u12540 \u12473 \u12290 \u23567 \u23398 \u29983 \u12363 \u12425 \u22823 \u20154 \u12414 \u12391 \u12289 \u12381 \u12428 \u12382 \u12428 \u12398 \u12473 \u12486 \u12540 \u12472 \u12395 \u26368 \u36969 \u12394 \u25351 \u23566 \u12434 \u25552 \u20379 \u12375 \u12414 \u12377 \u12290 </div>\
+  <div class="course-grid">\
+    <div class="card-f">\
+      <div class="ctag">COURSE 01</div>\
+      <div class="cage">\uc0\u23567 1\u12316 \u23567 3</div>\
+      <div class="cname">FOUNDATION COURSE<br>\uc0\u22522 \u30990 \u36939 \u21205 \u12467 \u12540 \u12473 </div>\
+      <div class="cdesc">\uc0\u36208 \u12427 \u12539 \u36339 \u12406 \u12539 \u25237 \u12370 \u12427 \u65281 \u12356 \u12429 \u12435 \u12394 \u21205 \u12365 \u12434 \u36938 \u12403 \u12394 \u12364 \u12425 \u12510 \u12473 \u12479 \u12540 \u12375 \u12424 \u12358 \u12290 \u12473 \u12509 \u12540 \u12484 \u12364 \u22823 \u22909 \u12365 \u12395 \u12394 \u12427 \u31532 \u19968 \u27497 \u12434 \u12356 \u12387 \u12375 \u12423 \u12395 \u36367 \u12415 \u20986 \u12381 \u12358 \u12290 </div>\
+      <div class="cpw">\
+        <div style="font-size:10px;color:var(--sky);margin-bottom:4px">\uc0\u23550 \u38754 \u12524 \u12483 \u12473 \u12531 \u26376 \u35613 </div>\
+        <div class="cpbig">6,500<span style="font-size:13px;font-weight:400;color:var(--sky)"> \uc0\u20870 /\u26376 </span></div>\
+        <div style="font-size:10px;color:var(--sky);margin-top:4px">\uc0\u20837 \u20250 \u37329  3,000\u20870 </div>\
+      </div>\
+    </div>\
+    <div class="card-d">\
+      <div class="ctag">COURSE 02</div>\
+      <div class="cage">\uc0\u23567 4\u12316 \u23567 6</div>\
+      <div class="cname">DEVELOPMENT COURSE<br>\uc0\u32946 \u25104 \u12467 \u12540 \u12473 </div>\
+      <div class="cdesc">\uc0\u25216 \u34899 \u12434 \u30952 \u12356 \u12390 \u12289 \u12418 \u12387 \u12392 \u36895 \u12367 \u12539 \u12418 \u12387 \u12392 \u36960 \u12367 \u12408 \u65281 \u26412 \u26684 \u30340 \u12394 \u38520 \u19978 \u12398 \u22522 \u30990 \u12434 \u23398 \u12403 \u12394 \u12364 \u12425 \u12289 \u12481 \u12540 \u12512 \u12391 \u20999 \u30923 \u29730 \u30952 \u12377 \u12427 \u21147 \u12434 \u32946 \u12390 \u12414 \u12377 \u12290 </div>\
+      <div class="cpw">\
+        <div style="font-size:10px;color:var(--mint);margin-bottom:4px">\uc0\u23550 \u38754 \u12524 \u12483 \u12473 \u12531 \u26376 \u35613 </div>\
+        <div class="cpbig">7,500<span style="font-size:13px;font-weight:400;color:var(--mint)"> \uc0\u20870 /\u26376 </span></div>\
+        <div style="font-size:10px;color:var(--mint);margin-top:4px">\uc0\u20837 \u20250 \u37329  3,000\u20870 </div>\
+      </div>\
+    </div>\
+    <div class="card-p">\
+      <div class="ctag">COURSE 03</div>\
+      <div class="cage">\uc0\u20013 \u23398 \u29983 \u20197 \u19978 </div>\
+      <div class="cname">PERFORMANCE COURSE<br>\uc0\u31478 \u25216 \u12467 \u12540 \u12473 </div>\
+      <div class="cdesc">\uc0\u25104 \u38263 \u26399 \u12398 \u24618 \u25105 \u12522 \u12473 \u12463 \u12434 \u26368 \u23567 \u38480 \u12395 \u12290 \u12501 \u12457 \u12540 \u12512 \u20998 \u26512 \u12539 \u36523 \u20307 \u25805 \u20316 \u12398 \u20877 \u35373 \u35336 \u12539 \u31478 \u25216 \u21147 \u21521 \u19978 \u12434 \u26412 \u26684 \u30340 \u12395 \u36861 \u27714 \u12377 \u12427 \u12467 \u12540 \u12473 \u12290 </div>\
+      <div class="cpw">\
+        <div class="prow"><span class="plabel">\uc0\u20013 \u23398 \u12539 \u39640 \u26657 \u29983 </span><span><span class="pval">9,800</span><span class="punit">\u20870 /\u26376 </span></span></div>\
+        <div class="prow"><span class="plabel">18\uc0\u27507 \u20197 \u19978 \u65288 \u22823 \u20154 \u65289 </span><span><span class="pval">14,800</span><span class="punit">\u20870 /\u26376 </span></span></div>\
+        <div style="font-size:10px;color:var(--faint);margin-top:4px">\uc0\u20837 \u20250 \u37329  5,000\u20870 </div>\
+      </div>\
+    </div>\
+  </div>\
+  <div class="note">\uc0\u8251  \u31478 \u25216 \u20250 \u21442 \u21152 \u36027 \u12539 \u12518 \u12491 \u12501 \u12457 \u12540 \u12512 \u20195 \u31561 \u12399 \u21029 \u36884 \u12290 </div>\
+</div>\
+<div class="deco"></div>\
+\
+<!-- SCHEDULE -->\
+<div class="sec" id="schedule" style="background:var(--bg2)">\
+  <div class="slabel">SCHEDULE</div>\
+  <div class="stitle">\uc0\u26178 \u38291 \u21106 </div>\
+  <div class="sline"></div>\
+  <div class="sdesc">\uc0\u21320 \u24460 \u12399 \u23550 \u38754 \u12524 \u12483 \u12473 \u12531 3\u12467 \u12540 \u12473 \u12290 \u21508 90\u20998 \u12539 \u12524 \u12483 \u12473 \u12531 \u38291 \u12395 20\u20998 \u12398 \u20241 \u25001 \u12434 \u35373 \u12369 \u12390 \u12356 \u12414 \u12377 \u12290 </div>\
+  <table class="sch-table">\
+    <thead><tr>\
+      <th style="width:24%">\uc0\u26178 \u38291 </th>\
+      <th style="width:32%">\uc0\u12467 \u12540 \u12473 </th>\
+      <th style="width:14%">\uc0\u24418 \u24335 </th>\
+      <th>\uc0\u23550 \u35937 </th>\
+    </tr></thead>\
+    <tbody>\
+      <tr><td colspan="4" style="background:var(--bg);padding:10px 18px;font-size:10px;color:var(--faint);letter-spacing:3px">\'97 \uc0\u21320 \u24460 \u12398 \u37096 \u65288 \u23550 \u38754 \u65289 \'97</td></tr>\
+      <tr>\
+        <td class="tc">15:30 \'96 17:00</td>\
+        <td><span class="badge bs">\uc0\u22522 \u30990 \u36939 \u21205 \u12467 \u12540 \u12473 </span></td>\
+        <td style="font-size:11px;color:var(--accent);letter-spacing:1px">\uc0\u23550 \u38754 </td>\
+        <td style="font-size:12px;color:var(--muted)">\uc0\u23567 1\u12316 \u23567 3</td>\
+      </tr>\
+      <tr class="break-tr"><td colspan="4">\'97 BREAK 20\uc0\u20998  \'97</td></tr>\
+      <tr>\
+        <td class="tc">17:20 \'96 18:50</td>\
+        <td><span class="badge bm">\uc0\u32946 \u25104 \u12467 \u12540 \u12473 </span></td>\
+        <td style="font-size:11px;color:var(--accent);letter-spacing:1px">\uc0\u23550 \u38754 </td>\
+        <td style="font-size:12px;color:var(--muted)">\uc0\u23567 4\u12316 \u23567 6</td>\
+      </tr>\
+      <tr class="break-tr"><td colspan="4">\'97 BREAK 20\uc0\u20998  \'97</td></tr>\
+      <tr>\
+        <td class="tc">19:10 \'96 20:40</td>\
+        <td><span class="badge bp">\uc0\u31478 \u25216 \u12467 \u12540 \u12473 </span></td>\
+        <td style="font-size:11px;color:var(--accent);letter-spacing:1px">\uc0\u23550 \u38754 </td>\
+        <td style="font-size:12px;color:var(--muted)">\uc0\u20013 \u23398 \u29983 \u20197 \u19978 </td>\
+      </tr>\
+    </tbody>\
+  </table>\
+  <div class="note" style="margin-top:12px">\uc0\u8251  \u36913 \u26411 \u12418 \u21516 \u27096 \u12398 \u12473 \u12465 \u12472 \u12517 \u12540 \u12523 \u12391 \u23455 \u26045 \u65288 14:00\u12316 \u65289 \u12290 </div>\
+</div>\
+<div class="deco"></div>\
+\
+<!-- ONLINE -->\
+<div class="sec" id="online" style="background:var(--bg)">\
+  <div class="slabel">ONLINE</div>\
+  <div class="stitle">\uc0\u12458 \u12531 \u12521 \u12452 \u12531 \u12467 \u12540 \u12473 </div>\
+  <div class="sline"></div>\
+  <div class="sdesc">\uc0\u22580 \u25152 \u12539 \u26178 \u38291 \u12434 \u36984 \u12400 \u12394 \u12356 \u12501 \u12524 \u12461 \u12471 \u12502 \u12523 \u25351 \u23566 \u12290 \u12467 \u12540 \u12481 \u12392 \u21452 \u26041 \u12398 \u37117 \u21512 \u12398 \u33391 \u12356 \u12479 \u12452 \u12511 \u12531 \u12464 \u12391 <strong style="color:var(--white)">40\u20998 \u12398 \u12499 \u12487 \u12458 \u12475 \u12483 \u12471 \u12519 \u12531 </strong>\u12434 \u23455 \u26045 \u12375 \u12414 \u12377 \u12290 </div>\
+  <div class="online-note-box">\
+    \uc0\u23550 \u38754 \u12467 \u12540 \u12473 \u12395 \u30003 \u12375 \u36796 \u12415 \u20013 \u12398 \u20250 \u21729 \u12399 \u12289 \u12458 \u12531 \u12521 \u12452 \u12531 \u25351 \u23566 \u12434 <strong style="color:var(--accent2)">\u28961 \u20767 </strong>\u12391 \u21463 \u12369 \u12425 \u12428 \u12414 \u12377 \u12290 <br>\
+    \uc0\u12458 \u12531 \u12521 \u12452 \u12531 \u12467 \u12540 \u12473 \u20250 \u21729 \u12364 \u23550 \u38754 \u12524 \u12483 \u12473 \u12531 \u12408 \u12473 \u12509 \u12483 \u12488 \u21442 \u21152 \u12377 \u12427 \u22580 \u21512 \u12399 \u12289 1\u22238 \u20998 \u12398 \u21442 \u21152 \u26009 \u12364 \u21029 \u36884 \u12363 \u12363 \u12426 \u12414 \u12377 \u12290 \
+  </div>\
+  <div class="online-grid">\
+    <div class="oc oc-s">\
+      <div class="ot">\uc0\u22522 \u30990 \u36939 \u21205  ONLINE</div>\
+      <div class="od">\uc0\u12362 \u12358 \u12385 \u12391 \u27005 \u12375 \u12367 \u21205 \u12371 \u12358 \u65281 \u12467 \u12540 \u12481 \u12392 \u19968 \u32210 \u12395 \u22522 \u30990 \u30340 \u12394 \u12473 \u12509 \u12540 \u12484 \u12512 \u12540 \u12502 \u12513 \u12531 \u12488 \u12434 \u30906 \u35469 \u12391 \u12365 \u12414 \u12377 \u12290 </div>\
+      <div class="free-pill fp-s">\uc0\u23550 \u38754 \u20250 \u21729 \u12399 \u28961 \u26009 </div>\
+      <div class="op">3,800<span class="ou">\uc0\u20870 /\u26376 </span></div>\
+      <div style="font-size:10px;color:var(--sky);margin-top:2px">\uc0\u23550 \u35937 \u65306 \u23567 1\u12316 \u23567 3</div>\
+      <div class="spot" style="color:var(--sky);border-top:1px solid rgba(91,155,213,0.2)">\uc0\u12473 \u12509 \u12483 \u12488 \u21442 \u21152 \u65306 1,500\u20870  / \u22238 </div>\
+    </div>\
+    <div class="oc oc-m">\
+      <div class="ot">\uc0\u32946 \u25104  ONLINE</div>\
+      <div class="od">\uc0\u12501 \u12457 \u12540 \u12512 \u21205 \u30011 \u12434 \u20849 \u26377 \u12375 \u12394 \u12364 \u12425 \u25216 \u34899 \u12434 \u30952 \u12371 \u12358 \u12290 \u26144 \u20687 \u12501 \u12451 \u12540 \u12489 \u12496 \u12483 \u12463 \u12391 \u21177 \u29575 \u30340 \u12395 \u19978 \u36948 \u12391 \u12365 \u12414 \u12377 \u12290 </div>\
+      <div class="free-pill fp-m">\uc0\u23550 \u38754 \u20250 \u21729 \u12399 \u28961 \u26009 </div>\
+      <div class="op">4,500<span class="ou">\uc0\u20870 /\u26376 </span></div>\
+      <div style="font-size:10px;color:var(--mint);margin-top:2px">\uc0\u23550 \u35937 \u65306 \u23567 4\u12316 \u23567 6</div>\
+      <div class="spot" style="color:var(--mint);border-top:1px solid rgba(59,170,130,0.2)">\uc0\u12473 \u12509 \u12483 \u12488 \u21442 \u21152 \u65306 1,800\u20870  / \u22238 </div>\
+    </div>\
+    <div class="oc oc-d">\
+      <div class="ot">\uc0\u31478 \u25216  ONLINE\u65288 \u20013 \u39640 \u29983 \u65289 </div>\
+      <div class="od">\uc0\u26144 \u20687 \u35299 \u26512 \u12391 \u36208 \u12501 \u12457 \u12540 \u12512 \u12434 \u31934 \u23494 \u12481 \u12455 \u12483 \u12463 \u12290 \u24618 \u25105 \u20104 \u38450 \u12539 \u36523 \u20307 \u25805 \u20316 \u12539 \u35352 \u37682 \u21521 \u19978 \u12398 \u20491 \u21029 \u25351 \u23566 \u12290 </div>\
+      <div class="free-pill fp-d">\uc0\u23550 \u38754 \u20250 \u21729 \u12399 \u28961 \u26009 </div>\
+      <div class="op">6,500<span class="ou" style="color:var(--muted)">\uc0\u20870 /\u26376 </span></div>\
+      <div style="font-size:10px;color:var(--faint);margin-top:2px">\uc0\u23550 \u35937 \u65306 \u20013 \u23398 \u29983 \u12316 \u39640 \u26657 \u29983 </div>\
+      <div class="spot" style="color:rgba(232,74,58,0.6);border-top:1px solid rgba(240,242,245,0.08)">\uc0\u12473 \u12509 \u12483 \u12488 \u21442 \u21152 \u65306 2,200\u20870  / \u22238 </div>\
+    </div>\
+    <div class="oc oc-g">\
+      <div class="ot">\uc0\u31478 \u25216  ONLINE\u65288 \u22823 \u20154 \u65289 </div>\
+      <div class="od">\uc0\u31038 \u20250 \u20154 \u12539 \u22823 \u23398 \u29983 \u21521 \u12369 \u12398 \u39640 \u24230 \u12394 \u12497 \u12540 \u12477 \u12490 \u12523 \u12503 \u12525 \u12464 \u12521 \u12512 \u12290 \u31478 \u25216 \u24489 \u24112 \u12539 \u35352 \u37682 \u26356 \u26032 \u12539 \u12521 \u12531 \u12491 \u12531 \u12464 \u25913 \u21892 \u12414 \u12391 \u12290 </div>\
+      <div class="free-pill fp-g">\uc0\u23550 \u38754 \u20250 \u21729 \u12399 \u28961 \u26009 </div>\
+      <div class="op">9,800<span class="ou" style="color:rgba(201,168,76,0.5)">\uc0\u20870 /\u26376 </span></div>\
+      <div style="font-size:10px;color:rgba(201,168,76,0.5);margin-top:2px">\uc0\u23550 \u35937 \u65306 18\u27507 \u20197 \u19978 </div>\
+      <div class="spot" style="color:rgba(201,168,76,0.55);border-top:1px solid rgba(240,242,245,0.08)">\uc0\u12473 \u12509 \u12483 \u12488 \u21442 \u21152 \u65306 3,000\u20870  / \u22238 </div>\
+    </div>\
+  </div>\
+</div>\
+<div class="deco"></div>\
+\
+<!-- PERSONAL -->\
+<div class="sec" id="personal" style="background:var(--bg2)">\
+  <div class="slabel">PERSONAL</div>\
+  <div class="stitle">\uc0\u12497 \u12540 \u12477 \u12490 \u12523 \u12524 \u12483 \u12473 \u12531 </div>\
+  <div class="sline"></div>\
+  <div class="sdesc">\uc0\u12467 \u12540 \u12481 \u12434 \u29420 \u21344 \u12375 \u12390 \u12289 \u12415 \u12387 \u12385 \u12426 90\u20998 \u12290 \u12467 \u12540 \u12473 \u12539 \u24180 \u40802 \u21839 \u12431 \u12378 \u21463 \u35611 \u21487 \u33021 \u12290 \u24179 \u26085 \u21320 \u21069 \u20013 \u12434 \u20013 \u24515 \u12395 \u20104 \u32004 \u21046 \u12391 \u21463 \u20184 \u12290 </div>\
+  <div class="personal-box">\
+    <div>\
+      <div class="pb-tag">PERSONAL LESSON \uc0\u65295  \u20104 \u32004 \u21046 \u12539 \u21336 \u30330 </div>\
+      <div class="pb-title">1\uc0\u23550 1\u12398 \u26412 \u26684 \u25351 \u23566 </div>\
+      <div class="pb-sub">\uc0\u12467 \u12540 \u12481 \u29420 \u21344  90\u20998 \u12475 \u12483 \u12471 \u12519 \u12531 </div>\
+      <div class="pb-desc">\
+        \uc0\u12464 \u12523 \u12540 \u12503 \u12524 \u12483 \u12473 \u12531 \u12391 \u12399 \u23626 \u12363 \u12394 \u12356 \u37096 \u20998 \u12414 \u12391 \u12289 \u12376 \u12387 \u12367 \u12426 \u19969 \u23527 \u12395 \u12290 \u12501 \u12457 \u12540 \u12512 \u25913 \u21892 \u12539 \u35352 \u37682 \u26356 \u26032 \u12539 \u33510 \u25163 \u20811 \u26381 \u12539 \u22823 \u20250 \u21069 \u12398 \u20181 \u19978 \u12370 \u12394 \u12393 \u12289 \u12354 \u12394 \u12383 \u12398 \u30446 \u27161 \u12395 \u23436 \u20840 \u12501 \u12457 \u12540 \u12459 \u12473 \u12290 \u12467 \u12540 \u12473 \u22312 \u31821 \u19981 \u35201 \u12289 \u21336 \u30330 OK\u12290 <br><br>\
+        <span style="font-size:11px;color:var(--faint)">\uc0\u24179 \u26085 \u21320 \u21069 \u20013 \u12434 \u20013 \u24515 \u12395 \u21463 \u20184 \u12290 \u20104 \u32004 \u12364 \u20837 \u12426 \u27425 \u31532 \u30906 \u23450 \u12375 \u12414 \u12377 \u12290 </span>\
+      </div>\
+      <a href="#contact" class="pb-btn">\uc0\u20104 \u32004 \u12434 \u20837 \u12428 \u12427  \u8594 </a>\
+    </div>\
+    <div>\
+      <div style="font-size:10px;color:var(--faint);letter-spacing:3px;text-align:right;margin-bottom:8px">1\uc0\u22238 \u12354 \u12383 \u12426 </div>\
+      <div class="pb-price">8,000<span style="font-size:20px;opacity:.5"> \uc0\u20870 </span></div>\
+      <div class="pb-plabel">90\uc0\u20998  \u65295  1\u12475 \u12483 \u12471 \u12519 \u12531 </div>\
+      <div style="margin-top:18px;font-size:11px;color:var(--faint);line-height:2;text-align:right">\uc0\u12467 \u12540 \u12473 \u22312 \u31821 \u12398 \u26377 \u28961 \u12434 \u21839 \u12431 \u12378 <br>\u20104 \u32004 \u21046 \u12539 \u20808 \u30528 \u38918 </div>\
+    </div>\
+  </div>\
+</div>\
+<div class="deco"></div>\
+\
+<!-- COACH -->\
+<div class="sec" id="coach" style="background:var(--bg)">\
+  <div class="slabel">COACH</div>\
+  <div class="stitle">\uc0\u20195 \u34920 \u12467 \u12540 \u12481 </div>\
+  <div class="sline"></div>\
+  <div class="coach-inner">\
+    <div>\
+      <div class="coach-photo"><div class="cp-initials">N.A</div></div>\
+    </div>\
+    <div>\
+      <div class="c-name-jp">\uc0\u23665 \u38555  \u20035 \u24859 </div>\
+      <div class="c-name-en">NOA YAMAGIVA</div>\
+      <div class="c-role">FOUNDER &amp; HEAD COACH \uc0\u65295  NOAH ATHLETICS ACADEMY \u20195 \u34920 </div>\
+      <div class="c-text">\
+        NOAH ATHLETICS ACADEMY\uc0\u12398 \u35373 \u31435 \u32773 \u12391 \u12354 \u12426 \u12289 \u12504 \u12483 \u12489 \u12467 \u12540 \u12481 \u12290 <br><br>\
+        \uc0\u12300 \u38520 \u19978 \u31478 \u25216 \u12399 \u12377 \u12409 \u12390 \u12398 \u12473 \u12509 \u12540 \u12484 \u12398 \u22522 \u30990 \u12391 \u12354 \u12427 \u12301 \u12392 \u12356 \u12358 \u20449 \u24565 \u12398 \u12418 \u12392 \u12289 \u23376 \u12393 \u12418 \u12383 \u12385 \u12364 \u12300 \u12391 \u12365 \u12383 \u65281 \u12301 \u12392 \u12356 \u12358 \u21916 \u12403 \u12434 \u24863 \u12376 \u12425 \u12428 \u12427 \u12424 \u12358 \u12289 \u19968 \u20154 \u12402 \u12392 \u12426 \u12398 \u25104 \u38263 \u27573 \u38542 \u12395 \u21512 \u12431 \u12379 \u12383 \u25351 \u23566 \u12434 \u34892 \u12387 \u12390 \u12356 \u12414 \u12377 \u12290 <br><br>\
+        \uc0\u36523 \u20307 \u21205 \u20316 \u12398 \u31185 \u23398 \u30340 \u12394 \u12450 \u12503 \u12525 \u12540 \u12481 \u12392 \u12473 \u12509 \u12540 \u12484 \u12434 \u27005 \u12375 \u12416 \u12371 \u12392 \u12398 \u22823 \u20999 \u12373 \u12434 \u34701 \u21512 \u12373 \u12379 \u12383 \u29420 \u33258 \u12398 \u12513 \u12477 \u12483 \u12489 \u12391 \u12289 \u36984 \u25163 \u12398 \u21487 \u33021 \u24615 \u12434 \u26368 \u22823 \u38480 \u12395 \u24341 \u12365 \u20986 \u12375 \u12414 \u12377 \u12290 \
+      </div>\
+    </div>\
+  </div>\
+</div>\
+<div class="deco"></div>\
+\
+<!-- CONTACT -->\
+<div class="contact-sec" id="contact">\
+  <div class="slabel" style="display:inline-block">CONTACT</div>\
+  <div class="stitle">\uc0\u20307 \u39443 \u30003 \u36796 \u12415 \u12539 \u12362 \u21839 \u12356 \u21512 \u12431 \u12379 </div>\
+  <div class="sline" style="margin:18px auto"></div>\
+  <div class="ct-sub">\uc0\u12414 \u12378 \u12399 \u28961 \u26009 \u20307 \u39443 \u12524 \u12483 \u12473 \u12531 \u12363 \u12425 \u12399 \u12376 \u12417 \u12414 \u12375 \u12423 \u12358 \u12290 <br>\u12362 \u27671 \u36605 \u12395 \u12372 \u36899 \u32097 \u12367 \u12384 \u12373 \u12356 \u12290 </div>\
+  <a href="mailto:info@noah-aa.com" class="btn-primary" style="margin:0 8px">\uc0\u28961 \u26009 \u20307 \u39443 \u12434 \u30003 \u12375 \u36796 \u12416 </a>\
+  <a href="mailto:info@noah-aa.com" class="btn-ghost" style="margin:0 8px">\uc0\u12362 \u21839 \u12356 \u21512 \u12431 \u12379 </a>\
+  <div style="margin-top:44px;font-size:11px;color:var(--faint);letter-spacing:1px">NOAH ATHLETICS ACADEMY \uc0\u65295  \u20195 \u34920 \u65306 \u23665 \u38555 \u20035 \u24859 </div>\
+</div>\
+\
+<footer>\
+  <div>\
+    <div class="fl">NOAH<span>.</span>AA</div>\
+    <div class="fl-sub">NOAH ATHLETICS ACADEMY</div>\
+  </div>\
+  <div class="fc">\'a9 2025 NOAH ATHLETICS ACADEMY. All rights reserved.</div>\
+</footer>\
+\
+</body>\
+</html>\
+\pard\pardeftab720\partightenfactor0
+\cf6 \strokec6 HTMLEOF\cf5 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \strokec7 echo\cf5 \strokec5  \cf6 \strokec6 "Done"
+\fs28 \cf5 \cb1 \strokec5 \
+\pard\pardeftab720\partightenfactor0
+
+\f2\b\fs16\fsmilli8250 \cf2 \cb3 \strokec2 \uc0\u20986 \u21147 \cb1 \
+\pard\pardeftab720\partightenfactor0
+
+\f1\b0\fs24 \cf5 \cb3 \strokec5 Done
+\fs28 \cb1 \
+}
